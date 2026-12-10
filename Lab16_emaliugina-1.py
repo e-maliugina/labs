@@ -30,3 +30,15 @@ with open(filename, mode='r', newline='', encoding='utf-8') as f:
             dates.append(current_date)
             rates.append(unemp_rate)
 
+plt.style.use('seaborn-v0_8')
+fig, ax = plt.subplots(figsize=(10, 6))
+ax.plot(dates, rates, color='tab:blue', linewidth=1.5)
+
+start_year = dates[0].year if dates else 1976
+end_year = dates[-1].year if dates else 2022
+ax.set_title(f"Ohio Unemployment (by Month): {start_year} - {end_year}", fontsize=16)
+ax.set_xlabel("Date", fontsize=12)
+ax.set_ylabel("Unemp Rate", fontsize=12)
+fig.autofmt_xdate()
+
+plt.savefig('ohio_unemployment.png', bbox_inches='tight')

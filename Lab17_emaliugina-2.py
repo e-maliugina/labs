@@ -33,3 +33,22 @@ for repo_dict in repo_dicts:
     description = repo_dict['description']
     hover_text = f"{owner}<br />{description}"
     hover_texts.append(hover_text)
+
+title = "Most-Starred Java Projects on GitHub"
+labels = {'x': 'Repository', 'y': 'Stars'}
+
+fig = ex.bar(
+    x=repo_links, 
+    y=stars, 
+    title=title, 
+    labels=labels,
+    hover_name=hover_texts,
+    color=stars,
+    color_continuous_scale='Viridis'
+)
+
+fig.update_layout(
+    title_font_size=28, 
+    xaxis_title_font_size=20,
+    yaxis_title_font_size=20
+)

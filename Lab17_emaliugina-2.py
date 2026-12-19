@@ -52,3 +52,5 @@ fig.update_layout(
     xaxis_title_font_size=20,
     yaxis_title_font_size=20
 )
+
+fig.write_html('java_repos.html')

@@ -20,10 +20,13 @@ for degree in range(0, 1081, 2):
     x_values.append(x)
     y_values.append(y)
 
-plt.plot(x_values, y_values)
+plt.plot(x_values, y_values, color='purple', linestyle='--', linewidth=2.5)
 
 plt.title("Archimedean Spiral")
 plt.xlabel("X-Axis")
 plt.ylabel("Y-Axis")
+
+plt.grid(True)
+plt.axis('equal')
 
 plt.savefig("my_spiral.png")

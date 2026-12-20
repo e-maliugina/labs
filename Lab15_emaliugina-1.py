@@ -19,3 +19,11 @@ for degree in range(0, 1081, 2):
     
     x_values.append(x)
     y_values.append(y)
+
+plt.plot(x_values, y_values)
+
+plt.title("Archimedean Spiral")
+plt.xlabel("X-Axis")
+plt.ylabel("Y-Axis")
+
+plt.savefig("my_spiral.png")

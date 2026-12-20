@@ -7,3 +7,15 @@
 import matplotlib.pyplot as plt
 import math
 
+x_values = []
+y_values = []
+
+for degree in range(0, 1081, 2):
+    radian = math.radians(degree)
+    radius = radian * 0.5
+    
+    x = radius * math.cos(radian)
+    y = radius * math.sin(radian)
+    
+    x_values.append(x)
+    y_values.append(y)
